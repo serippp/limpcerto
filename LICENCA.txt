@@ -1,0 +1,4 @@
+Bricolage Grotesque — Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+Manrope — Copyright 2018 The Manrope Project Authors (https://github.com/sharanda/manrope)
+Licenciadas sob a SIL Open Font License 1.1: https://openfontlicense.org
+Ficheiros obtidos de Fontsource (subconjunto latin).
